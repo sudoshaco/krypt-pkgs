@@ -1,0 +1,16 @@
+# Build-Outputs
+*.pkg.tar.zst
+*.pkg.tar.zst.sig
+src/
+pkg/
+out/
+
+# AUR-clones (werden im CI/Lokal frisch geholt)
+packages/*/.git/
+packages/*/src/
+packages/*/pkg/
+
+# Editor-Schmutz
+*.swp
+.idea/
+.vscode/
